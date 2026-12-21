@@ -6,7 +6,7 @@
 
 # ⬇️ How to Download
 * ## The Package [Ready-to-Run Version]
-  #### 1) Press "Phascinate" in the "Releases" section<br>2) Press Phascinate_Program.7z<br>3)  Extract the downloaded file<br>4) run the .exe file (skip the Microsoft Defender's pop-up)
+  #### 1) Choose a release in the "Releases" section<br>2) Press Phascinate_Program.7z<br>3)  Extract the downloaded file<br>4) run the .exe file (skip the Microsoft Defender's pop-up)
 
 
   
