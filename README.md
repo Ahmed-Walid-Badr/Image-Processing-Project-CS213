@@ -11,7 +11,7 @@
 
   
 * ## The Source Code [Debugging/Development Version]
-  #### 1) Press "Phascinate" in the "Releases" section<br>2) Press Source Code (zip/tar.gz)<br>3) Extract the downloaded file<br>4) Extract the Phascinate_src.zip file<br>5) Follow the README.txt instructions
+  #### 1) Choose a release in the "Releases" section<br>2) Press Source Code (zip/tar.gz)<br>3) Extract the downloaded file<br>4) Extract the Phascinate_src.zip file<br>5) Follow the README.txt instructions
   
 # 👥 Credits
 
